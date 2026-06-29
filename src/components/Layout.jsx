@@ -8,8 +8,7 @@ export default function Layout() {
       <header className="header">
         <div className="header-inner">
           <Link to="/" className="logo">
-            <span className="logo-main">Martinee</span>
-            <span className="logo-badge">LIVE</span>
+            <img src="/martinee-logo.png" alt="Martinee" className="logo-img" />
           </Link>
           <div className="header-sql">
             <span className="sql-text">SELECT winner FROM prizes WHERE event = 'Martinee'</span>
