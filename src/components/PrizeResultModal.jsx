@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-const LOCK_SECONDS = 5
+const LOCK_SECONDS = 3
 
 export default function PrizeResultModal({ prize, onClose }) {
   const [remaining, setRemaining] = useState(LOCK_SECONDS)
